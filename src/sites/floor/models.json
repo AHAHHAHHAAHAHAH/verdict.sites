@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-18T10:46:41.529Z",
+ "checkedAt": "2026-12-19T10:18:27.513Z",
  "models": [
   {
    "cat": "robot",
@@ -15,23 +15,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/Talc_C_Pro_W_Set_91ab504e-82e2-4b08-b2ed-c17670737784.png?v=1756979515&width=240",
    "key": "es|Roborock|roborock q7 m5",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "es",
-   "store": "Dreame",
-   "name": "Dreame D20",
-   "url": "https://es.dreametech.com/products/robot-aspirador-d20",
-   "price": 149.99,
-   "was": 209,
-   "specs": {
-    "pa": 13000
-   },
-   "color": "white",
-   "img": "https://cdn.shopify.com/s/files/1/0706/4489/1931/files/Base_Station-Left_85e0518d-2afe-4c4c-bb9c-9ad71bcf4cc4.jpg?v=1753757485&width=240",
-   "key": "es|Dreame|dreame d20",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -44,38 +28,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/Talc_C_W_Set.png?v=1759848856&width=240",
    "key": "es|Roborock|roborock q7 l5",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "es",
-   "store": "Dreame",
-   "name": "Dreame L10s Pro Gen 3",
-   "url": "https://es.dreametech.com/products/robot-aspirador-l10s-pro-gen-3-negro",
-   "price": 179,
-   "was": 299,
-   "specs": {
-    "pa": 13000
-   },
-   "color": "black",
-   "img": "https://cdn.shopify.com/s/files/1/0706/4489/1931/files/1_3bdcd57e-6912-4475-bd16-fa3a5bc18dbd.jpg?v=1764840916&width=240",
-   "key": "es|Dreame|dreame l10s pro gen 3",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "es",
-   "store": "Dreame",
-   "name": "Dreame L10s Ultra Gen 2",
-   "url": "https://es.dreametech.com/products/robot-aspirador-l10s-ultra-gen-2",
-   "price": 269,
-   "was": 299,
-   "specs": {
-    "pa": 10000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0706/4489/1931/files/Base_StationCharging_Dock.jpg?v=1725433379&width=240",
-   "key": "es|Dreame|dreame l10s ultra gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -90,7 +43,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/Talc_Lite_W_Set.png?v=1758034605&width=240",
    "key": "es|Roborock|roborock q10 x5",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -106,23 +59,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/Qrevo_2_Pro.png?v=1786083087&width=240",
    "key": "es|Roborock|roborock qrevo 2 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "es",
-   "store": "Dreame",
-   "name": "Dreame L10s Ultra Gen 3 Kit",
-   "url": "https://es.dreametech.com/products/robot-aspirador-l10s-ultra-gen-3-kit",
-   "price": 339,
-   "was": 499,
-   "specs": {
-    "pa": 25000
-   },
-   "color": "white",
-   "img": "https://cdn.shopify.com/s/files/1/0706/4489/1931/files/Total-Right-_-_01_b9574a0c-090f-4607-9101-d0a70526ad98.jpg?v=1763106613&width=240",
-   "key": "es|Dreame|dreame l10s ultra gen 3",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -134,7 +71,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0505/5224/2360/files/L60_SES.png?v=1723189174&width=240",
    "key": "es|Eufy|eufy l60",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -150,23 +87,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/f3ff48a5d73bac5e5a6393f7720c30d3.jpg?v=1777001512&width=240",
    "key": "es|Roborock|roborock qrevo s pro",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "es",
-   "store": "Dreame",
-   "name": "Dreame L50 Ultra AE",
-   "url": "https://es.dreametech.com/products/robot-aspirador-l50-ultra-ae-negro",
-   "price": 459,
-   "was": 599,
-   "specs": {
-    "pa": 28000
-   },
-   "color": "black",
-   "img": "https://cdn.shopify.com/s/files/1/0706/4489/1931/files/L50_Ultra_AE-Total-top.jpg?v=1773301131&width=240",
-   "key": "es|Dreame|dreame l50 ultra ae",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -182,7 +103,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/1_cc866923-53fd-4994-8b72-002dabee9316.png?v=1778739917&width=240",
    "key": "es|Roborock|roborock qrevo edge 2 succión hyperforce",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -194,7 +115,7 @@
    "was": 1449.99,
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/Saros10R_Set_2104b728-4902-4c53-a186-2d3cd038199f.png?v=1765520429&width=240",
    "key": "es|Roborock|roborock saros 10r",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -209,19 +130,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/BC.png?v=1791271122&width=240",
    "key": "es|Roborock|roborock qrevo edge 2 flow",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "es",
-   "store": "Dreame",
-   "name": "Dreame Matrix10 Ultra",
-   "url": "https://es.dreametech.com/products/robot-aspirador-matrix10-ultra",
-   "price": 599,
-   "was": 1299,
-   "img": "https://cdn.shopify.com/s/files/1/0706/4489/1931/files/20251106-154313.565-3.jpg?v=1762417153&width=240",
-   "key": "es|Dreame|dreame matrix10 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -237,7 +146,7 @@
    "color": "silver",
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/Z70_S_Set_50efb901-2d20-4d81-a2fd-cf467754e0c6.png?v=1759851268&width=240",
    "key": "es|Roborock|roborock saros z70",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -252,7 +161,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/Qrevo_S5V_W.png?v=1756974278&width=240",
    "key": "es|Roborock|roborock qrevo s5v",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -265,7 +174,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/1_ecf24e97-0996-489b-ad64-936008b9ecb8.jpg?v=1773827121&width=240",
    "key": "es|Roborock|roborock saros 20 sonic",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -280,7 +189,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/img_v3_02vn_98015bc3-13a0-40b5-a29b-1fcb219eb45g.png?v=1774408992&width=240",
    "key": "es|Roborock|roborock saros 20",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -295,7 +204,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0505/5224/2360/files/1_04ddf750-20df-4c41-b46d-d98f5e7dacc2.png?v=1739846975&width=240",
    "key": "es|Eufy|eufy x10 pro omni",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -310,7 +219,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/1_9aa4c16d-aa21-4f8e-a433-754a945cd5cc.png?v=1778739922&width=240",
    "key": "es|Roborock|roborock qrevo edge 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -324,7 +233,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0505/5224/2360/files/Frame_1312320522_461577c5-4031-4148-a6f6-049176696516.png?v=1765336609&width=240",
    "key": "es|Eufy|eufy omni e25",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -338,7 +247,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0505/5224/2360/files/20250604-181242.png?v=1788920296&width=240",
    "key": "es|Eufy|eufy omni e28",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -353,7 +262,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/QrevoEdgeS5AB.png?v=1756974202&width=240",
    "key": "es|Roborock|roborock qrevo edge s5a",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -367,7 +276,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0505/5224/2360/files/T2081G11_T210L110_T291N110_T291Q110_T291P110_1200X1200_514323f9-b48f-4fe2-ba5d-37d40d7708ce.png?v=1787737324&width=240",
    "key": "es|Eufy|eufy hydrojet s2 deluxe",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -383,23 +292,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/Talc_C_Pro_W_Set_b80ce93d-cc43-4b15-a8e9-cc039c87f6e0.png?v=1776680906&width=240",
    "key": "fr|Roborock|roborock q7 m5",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame D20",
-   "url": "https://fr.dreametech.com/products/d20-robot-aspirateur-laveur",
-   "price": 159,
-   "was": 199,
-   "specs": {
-    "pa": 13000
-   },
-   "color": "white",
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/Base_Station-Left_940773c1-9c2b-47c1-a030-75187c08e5fd.jpg?v=1753753903&width=240",
-   "key": "fr|Dreame|dreame d20",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -412,23 +305,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/Talc_C_B_Set_876f0ec3-bd11-4bae-80ef-7a7a233e5293.png?v=1770610501&width=240",
    "key": "fr|Roborock|roborock q7 l5",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame L10s Pro Gen 3",
-   "url": "https://fr.dreametech.com/products/dreame-l10s-pro-gen-3-noir-robot-aspirateur-laveur",
-   "price": 179,
-   "was": 299,
-   "specs": {
-    "pa": 13000
-   },
-   "color": "black",
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/1_b3c6a8ff-aaa3-41f9-b1ba-217883acd415.jpg?v=1764840903&width=240",
-   "key": "fr|Dreame|dreame l10s pro gen 3",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -444,38 +321,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0916/7093/7905/files/Narwal_Freo_S_Aspirateur_Robot_Laveur.png?v=1772525265&width=240",
    "key": "fr|Narwal|narwal freo s",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame D10 Plus Gen 2",
-   "url": "https://fr.dreametech.com/products/d10-plus-gen-2",
-   "price": 199,
-   "was": 249,
-   "specs": {
-    "pa": 6000
-   },
-   "color": "white",
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/Total-Right-01.jpg?v=1717660895&width=240",
-   "key": "fr|Dreame|dreame d10 plus gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame L10s Ultra Gen 2",
-   "url": "https://fr.dreametech.com/products/l10s-ultra-gen-2",
-   "price": 299,
-   "was": 349,
-   "specs": {
-    "pa": 10000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/Base_StationCharging_Dock.jpg?v=1725433521&width=240",
-   "key": "fr|Dreame|dreame l10s ultra gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -491,7 +337,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/f3ff48a5d73bac5e5a6393f7720c30d3_926a5454-2ba4-4ebc-9ce7-579072c1668b.jpg?v=1776856147&width=240",
    "key": "fr|Roborock|roborock qrevo s pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -507,7 +353,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/2_032cc2e4-0e8e-4c6c-abaa-128cfedafa68.png?v=1789812392&width=240",
    "key": "fr|Roborock|roborock qrevo 2 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -523,22 +369,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/1_9da31b27-f1eb-4f08-9b2c-cc3b1cfb4ead.png?v=1778727795&width=240",
    "key": "fr|Roborock|roborock qrevo edge 2",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame L10s Ultra Gen 3 Kit",
-   "url": "https://fr.dreametech.com/products/l10s-ultra-gen-3-kit-robot-aspirateur-laveur",
-   "price": 499,
-   "specs": {
-    "pa": 25000
-   },
-   "color": "white",
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/Total-Right-_-_01_7e59e193-1667-472c-b4f9-0cd9199ad62d.jpg?v=1763091298&width=240",
-   "key": "fr|Dreame|dreame l10s ultra gen 3",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -554,7 +385,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0916/7093/7905/files/CX4_5e2df68a-09b0-40bc-a170-21d42699a111.png?v=1775186178&width=240",
    "key": "fr|Narwal|narwal freo z10 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -566,7 +397,7 @@
    "was": 999.99,
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/Saros10R5.jpg?v=1796039139&width=240",
    "key": "fr|Roborock|roborock saros 10r",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -581,22 +412,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/14.png?v=1772707816&width=240",
    "key": "fr|Roborock|roborock qrevo curv 2 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame L50 Ultra AE",
-   "url": "https://fr.dreametech.com/products/dreame-l50-ultra-ae-noir-robot-aspirateur-laveur",
-   "price": 599,
-   "specs": {
-    "pa": 28000
-   },
-   "color": "black",
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/L50_Ultra_AE-Dual-Flex-Arm-Technology.jpg?v=1773138470&width=240",
-   "key": "fr|Dreame|dreame l50 ultra ae",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -610,7 +426,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0568/9691/3539/files/C30.png?v=1793091510&width=240",
    "key": "fr|Eufy|eufy 2 en 1 c30",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -624,7 +440,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0568/9691/3539/files/c28solo_ea24c87e-6729-4735-8359-a7e2e5edf808.png?v=1793955020&width=240",
    "key": "fr|Eufy|eufy omni c28",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -638,7 +454,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0568/9691/3539/files/C20.png?v=1729826177&width=240",
    "key": "fr|Eufy|eufy omni c20",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -653,7 +469,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0916/7093/7905/files/adbd64503fcd5abaff264259d2f44cad_7c0c0d9e-e058-4f13-a105-8d32f41e8e5f.png?v=1797331287&width=240",
    "key": "fr|Narwal|narwal freo 20 edge",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -668,7 +484,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0916/7093/7905/files/Frame_1312319310.jpg?v=1774851506&width=240",
    "key": "fr|Narwal|narwal flow",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -683,19 +499,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/BC.png?v=1787513905&width=240",
    "key": "fr|Roborock|roborock qrevo edge 2 flow",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame Matrix10 Ultra",
-   "url": "https://fr.dreametech.com/products/dreame-matrix10-ultra-robot-aspirateur-laveur",
-   "price": 649,
-   "was": 1199,
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/1-_3_3d34e974-e36b-47d5-b859-a4c66b04a668.jpg?v=1762411919&width=240",
-   "key": "fr|Dreame|dreame matrix10 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -711,7 +515,7 @@
    "color": "silver",
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/20261208-165912.jpg?v=1796720379&width=240",
    "key": "fr|Roborock|roborock saros z70",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -725,7 +529,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0568/9691/3539/files/Frame2121235500.png?v=1789616622&width=240",
    "key": "fr|Eufy|eufy 2 en 1 c30 edge",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -736,7 +540,7 @@
    "price": 699.99,
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/RV2800YEEU_01.jpg",
    "key": "fr|Shark|rv2800yeeu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -751,7 +555,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/Saros20_Set.jpg?v=1796039140&width=240",
    "key": "fr|Roborock|roborock saros 20",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -766,7 +570,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0568/9691/3539/files/1_583c6575-9cf3-4375-b7bf-a0d1e44b4676.png?v=1738932820&width=240",
    "key": "fr|Eufy|eufy x10 pro omni",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -781,7 +585,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0916/7093/7905/files/Freo20XMAS.png?v=1797330894&width=240",
    "key": "fr|Narwal|narwal freo 20",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -794,7 +598,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/Saros20Sonic_9b8c2631-574e-45ae-916e-f723ba77e40d.jpg?v=1797476301&width=240",
    "key": "fr|Roborock|roborock saros 20 sonic",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -809,7 +613,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0568/9691/3539/files/e25_52f0dcc4-9cf8-41dd-af60-df5f8b080c1d.png?v=1793955020&width=240",
    "key": "fr|Eufy|eufy omni e25",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -821,7 +625,7 @@
    "color": "white",
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/AV2800ZEEUWH_01.jpg",
    "key": "fr|Shark|av2800zeeu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -835,7 +639,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0568/9691/3539/files/Group_2147226385.png?v=1795743350&width=240",
    "key": "fr|Eufy|eufy omni e35",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -849,7 +653,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0568/9691/3539/files/e28_e6a4f6f5-a86c-485f-a2bd-69976ba5c9d9.png?v=1793955020&width=240",
    "key": "fr|Eufy|eufy omni e28",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -864,7 +668,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0916/7093/7905/files/FLOW2BWHITEXMAS.png?v=1797330529&width=240",
    "key": "fr|Narwal|narwal flow 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -879,7 +683,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0568/9691/3539/files/s2_1200_1200_8c65ff69-5890-4a81-aba6-78d6aadf1ba0.png?v=1796617257&width=240",
    "key": "fr|Eufy|eufy omni s2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -895,23 +699,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/TalcCProB_Set.png?v=1759791612&width=240",
    "key": "it|Roborock|roborock q7 m5",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "it",
-   "store": "Dreame",
-   "name": "Dreame D20",
-   "url": "https://it.dreametech.com/products/robot-aspirapolvere-d20",
-   "price": 159,
-   "was": 199,
-   "specs": {
-    "pa": 13000
-   },
-   "color": "white",
-   "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/Base_Station-Left_caed5197-9a7e-44c7-bfc7-6980ce51e66a.jpg?v=1753754075&width=240",
-   "key": "it|Dreame|dreame d20",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -924,22 +712,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/TalcC_B_Set_d233e4ab-ddaa-4b89-866c-8f641b117d7f.png?v=1756976301&width=240",
    "key": "it|Roborock|roborock q7 l5",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "it",
-   "store": "Dreame",
-   "name": "Dreame L10s Pro Gen 3",
-   "url": "https://it.dreametech.com/products/robot-aspirapolvere-l10s-pro-gen-3",
-   "price": 179,
-   "was": 299,
-   "specs": {
-    "pa": 13000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/1_324b2797-56e9-4fc0-89a4-22605be75d15.jpg?v=1754275486&width=240",
-   "key": "it|Dreame|dreame l10s pro gen 3",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -955,7 +728,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0819/9159/8353/files/narwal-freo-s-robot-aspirapolvere-e-lavapavimenti-incrementing-number-6573020.png?v=1773717427&width=240",
    "key": "it|Narwal|narwal freo s",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -971,21 +744,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/qrevosproblack.png?v=1776930939&width=240",
    "key": "it|Roborock|roborock qrevo s pro",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "it",
-   "store": "Dreame",
-   "name": "Dreame L10s Ultra Gen 2",
-   "url": "https://it.dreametech.com/products/l10s-ultra-gen-2",
-   "price": 349,
-   "specs": {
-    "pa": 10000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/Base_StationCharging_Dock.jpg?v=1762324919&width=240",
-   "key": "it|Dreame|dreame l10s ultra gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -997,7 +756,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0844/3491/1522/products/Frame482265_e8f76c1d-ac22-4ce9-9cdf-4c2a0e128b7f.png?v=1723189847&width=240",
    "key": "it|Eufy|eufy clean l60",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1013,7 +772,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/Qrevo2Pro.png?v=1785913988&width=240",
    "key": "it|Roborock|roborock qrevo 2 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1029,7 +788,7 @@
    "color": "grey",
    "img": "https://cdn.shopify.com/s/files/1/0819/9159/8353/files/narwal-freo-z10-ultra-robot-aspirapolvere-e-lavapavimenti-incrementing-number-192853.png?v=1775211298&width=240",
    "key": "it|Narwal|narwal freo z10 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1045,22 +804,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/qrevoedge2setwhite.png?v=1778737925&width=240",
    "key": "it|Roborock|roborock qrevo edge 2",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "it",
-   "store": "Dreame",
-   "name": "Dreame L10s Ultra Gen 3 Kit",
-   "url": "https://it.dreametech.com/products/dreame-robot-aspirapolvere-l10s-ultra-gen-3-kit",
-   "price": 499,
-   "specs": {
-    "pa": 25000
-   },
-   "color": "white",
-   "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/Total-Right-_-_01_6bcc3a3d-cc86-463f-9fe2-769caa6a22d8.jpg?v=1763091730&width=240",
-   "key": "it|Dreame|dreame l10s ultra gen 3",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1072,23 +816,7 @@
    "was": 1499.99,
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/Saros10R_Set_dbc8085a-003b-44f5-a6d6-4d2c9d4dcb52.png?v=1760008401&width=240",
    "key": "it|Roborock|roborock 10r",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "robot",
-   "market": "it",
-   "store": "Dreame",
-   "name": "Dreame L50 Ultra AE",
-   "url": "https://it.dreametech.com/products/dreame-l50-ultra-ae-robot-aspirapolvere",
-   "price": 549,
-   "was": 599,
-   "specs": {
-    "pa": 28000
-   },
-   "color": "white",
-   "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/L50_Ultra_AE-Total-top-_-_1.jpg?v=1773299104&width=240",
-   "key": "it|Dreame|dreame l50 ultra ae",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1103,7 +831,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/RoborockQrevoCurv2ProRobotAspirapolvereconstazionemultifunzionale3_1.jpg?v=1764344063&width=240",
    "key": "it|Roborock|roborock qrevo curv 2 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1117,7 +845,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/3034a1133efe01daba919094b70c6310_50412ea7-fcdc-42d6-bf98-552695ea0a2d.jpg?v=1757334119&width=240",
    "key": "it|Dreame|dreame l10s pro ultra heat",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1132,7 +860,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0819/9159/8353/files/narwal-freo-20-edge-robot-aspirapolvere-lavapavimenti-incrementing-number-8029022.png?v=1797413408&width=240",
    "key": "it|Narwal|narwal freo 20 edge",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1147,7 +875,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0819/9159/8353/files/AX12.png?v=1774843697&width=240",
    "key": "it|Narwal|narwal flow",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1162,7 +890,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/adbd64503fcd5abaff264259d2f44cad.png?v=1789113551&width=240",
    "key": "it|Roborock|roborock qrevo edge 2 flow",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1178,7 +906,7 @@
    "color": "silver",
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/Z70S_Set_f8e976ff-c904-46e4-a713-0687dd2b57e7.png?v=1756965508&width=240",
    "key": "it|Roborock|roborock saros z70",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1192,7 +920,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0844/3491/1522/files/image_f34067ee-0fe0-484a-b88b-5b07c476a7b6.png?v=1769753549&width=240",
    "key": "it|Eufy|eufy omni c28",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1207,7 +935,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/87082d4001e635d087b23b2585c45d93.png?v=1770692720&width=240",
    "key": "it|Roborock|roborock saros 20",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1220,7 +948,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/Saros20Sonic.png?v=1773898565&width=240",
    "key": "it|Roborock|roborock saros 20 sonic",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1235,7 +963,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0819/9159/8353/files/narwal-freo-20-robot-aspirapolvere-e-lavapavimenti-incrementing-number-6430262.png?v=1797413409&width=240",
    "key": "it|Narwal|narwal freo 20",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1250,7 +978,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0819/9159/8353/files/narwal-flow-2-robot-aspirapolvere-e-lavapavimenti-incrementing-number-9648270.png?v=1797413409&width=240",
    "key": "it|Narwal|narwal flow 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1264,7 +992,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0844/3491/1522/files/t2353g11.png?v=1765334345&width=240",
    "key": "it|Eufy|eufy omni e25",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1279,7 +1007,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0819/9159/8353/files/narwal-freo-z-ultra-robot-aspirapolvere-e-lavapavimenti-incrementing-number-870619.jpg?v=1754382933&width=240",
    "key": "it|Narwal|narwal freo",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1292,7 +1020,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/2_105be791-1e25-4438-800f-58c09e4f0683.png?v=1788256043&width=240",
    "key": "it|Roborock|roborock saros 20 neo",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1307,7 +1035,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0844/3491/1522/files/s2_2_49d3bfe7-7462-43dc-9551-563b4d74207b.png?v=1767750908&width=240",
    "key": "it|Eufy|eufy hydrojet s2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1321,7 +1049,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0844/3491/1522/files/s2pro.png?v=1796300846&width=240",
    "key": "it|Eufy|eufy s2 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1336,7 +1064,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0844/3491/1522/files/T2081G11_T210L110_T291N110_T291Q110_T291P110_1200X1200_514323f9-b48f-4fe2-ba5d-37d40d7708ce.png?v=1786679576&width=240",
    "key": "it|Eufy|eufy hydrojet s2 deluxe",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1352,7 +1080,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/TalcCProB_Set.png?v=1756973870&width=240",
    "key": "pl|Roborock|roborock q7 m5",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1368,7 +1096,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/TalcC_B_Set.png?v=1756974752&width=240",
    "key": "pl|Roborock|roborock q7 l5",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1381,7 +1109,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/7_58492bc5-e27b-461f-9c23-9d22dcad6099.jpg?v=1754294297&width=240",
    "key": "pl|Dreame|dreame d20 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1394,7 +1122,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/TalcLiteB_Set.png?v=1756973549&width=240",
    "key": "pl|Roborock|roborock q10 x5",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1410,7 +1138,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/f3ff48a5d73bac5e5a6393f7720c30d3.jpg?v=1776849521&width=240",
    "key": "pl|Roborock|roborock qrevo s pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1426,7 +1154,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/Total-Right-_-_01_dfc1fb03-1f56-4084-84d6-cb6cecfd6c10.jpg?v=1777341494&width=240",
    "key": "pl|Dreame|dreame l10s ultra gen 3",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1442,7 +1170,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/1_37e6d111-a15b-4ce2-b1d6-6f21341fdcc5.jpg?v=1787816146&width=240",
    "key": "pl|Roborock|roborock qrevo 2 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1458,7 +1186,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/1_700d4d23-a8f2-4f4e-9e3c-2dfb25c99667.png?v=1781666628&width=240",
    "key": "pl|Roborock|roborock qrevo edge 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1470,7 +1198,7 @@
    "was": 4399,
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/1_d260d3f7-0654-4e3e-bb8a-7825c1df33c8.jpg?v=1760000218&width=240",
    "key": "pl|Roborock|roborock saros 10r",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1483,7 +1211,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/Total-Right-_-_02_7e2fbe54-727e-4762-aed1-8f270209b1bb.webp?v=1753864592&width=240",
    "key": "pl|Dreame|dreame x50 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1497,7 +1225,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0555/1167/9128/files/T210S111_TD01_V1_1.png?v=1792654055&width=240",
    "key": "pl|Eufy|eufy c30",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1511,7 +1239,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0555/1167/9128/files/Frame_2121236350.png?v=1773046542&width=240",
    "key": "pl|Eufy|eufy omni c28",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1524,7 +1252,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/Total-Right-_-_01_c124cabb-6dde-44b9-bed1-30a0c7d2d934.jpg?v=1775812138&width=240",
    "key": "pl|Dreame|dreame aqua10 ultra track",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1539,7 +1267,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/20260312-183346.png?v=1773823641&width=240",
    "key": "pl|Roborock|roborock saros 20",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1552,7 +1280,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/Total-Right-_-_01_7bf27496-ffd3-48f5-8f09-5bf45e29ed23.jpg?v=1774942877&width=240",
    "key": "pl|Dreame|dreame aqua10 ultra roller",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1565,7 +1293,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/1_c54eb0e9-aea0-4136-a2ab-ccd32766c817.jpg?v=1773027387&width=240",
    "key": "pl|Roborock|roborock saros 20 sonic",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1579,7 +1307,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0555/1167/9128/files/T210Q111_TD01_V1_1.png?v=1792144626&width=240",
    "key": "pl|Eufy|eufy c30 edge",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1592,7 +1320,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/Total-Right-_-_02_3c44c1a8-ba34-4a53-87dc-b6bf7993446a.jpg?v=1761789015&width=240",
    "key": "pl|Dreame|dreame matrix10 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1606,7 +1334,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0555/1167/9128/files/image_9c100109-c39d-4ac2-9e84-4e964e9cda64.webp?v=1773046542&width=240",
    "key": "pl|Eufy|eufy omni c28 early bird perks",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1622,7 +1350,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/X60_Max_Ultra_Complete-W.webp?v=1774946071&width=240",
    "key": "pl|Dreame|dreame x60 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1637,7 +1365,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0555/1167/9128/files/E25-__Front.png?v=1763695008&width=240",
    "key": "pl|Eufy|eufy omni e25",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1648,7 +1376,7 @@
    "price": 4299,
    "img": "https://cdn.shopify.com/s/files/1/0555/1167/9128/files/BUNDLE-T210MV11-1-T292J111-1_1.png?v=1792400042&width=240",
    "key": "pl|Eufy|eufy omni e35",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1664,7 +1392,7 @@
    "color": "silver",
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/Z70S_Set_533cfea3-85d7-4f5a-9299-8843f6c4d557.png?v=1756965360&width=240",
    "key": "pl|Roborock|roborock saros z70",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1680,7 +1408,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/Total-Right-_-_01-_-LDS_fe8ce5c4-f538-4c22-863f-0323981a97a5.jpg?v=1782183140&width=240",
    "key": "pl|Dreame|dreame x60 pro ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1696,7 +1424,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/1-4_a0c62c33-f9ef-4600-9123-4c2e7e5be09a.jpg?v=1796375830&width=240",
    "key": "pl|Dreame|dreame aqua 20 pro ultra roller s",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1711,7 +1439,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0449/7604/6239/files/TalcCProB_Set.png?v=1756973932&width=240",
    "key": "se|Roborock|roborock q7 m5",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1727,7 +1455,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0449/7604/6239/files/Qrevo2Pro_5a3bedba-a3d0-4257-bae8-74cab90ccf85.png?v=1787134753&width=240",
    "key": "se|Roborock|roborock qrevo 2 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1743,7 +1471,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0790/0774/4289/files/Total-Right-_-_01_dfc1fb03-1f56-4084-84d6-cb6cecfd6c10.jpg?v=1769752769&width=240",
    "key": "se|Dreame|dreame l10s ultra gen3",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1755,7 +1483,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0449/7604/6239/files/Q7_L5_B.png?v=1762154710&width=240",
    "key": "se|Roborock|roborock q7 l5",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1770,7 +1498,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0449/7604/6239/files/f3ff48a5d73bac5e5a6393f7720c30d3_d92dfac2-cc48-4464-bda6-995f57b42a5a.jpg?v=1776998129&width=240",
    "key": "se|Roborock|roborock qrevo s pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1785,7 +1513,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0449/7604/6239/files/Saros20.jpg?v=1796612784&width=240",
    "key": "se|Roborock|roborock saros 20",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1801,7 +1529,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0790/0774/4289/files/L50s_Pro_Ultra-Total-right-_-__500x500_webp.webp?v=1778576184&width=240",
    "key": "se|Dreame|dreame l50s pro ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1816,7 +1544,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0790/0774/4289/files/L50UltraAE-Total-right-_-__500x500_webp.webp?v=1778575449&width=240",
    "key": "se|Dreame|dreame l50 ultra ae",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1831,7 +1559,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0449/7604/6239/files/Group1739328488.png?v=1794640670&width=240",
    "key": "se|Roborock|roborock qrevo edge 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1845,7 +1573,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0449/7604/6239/files/adbd64503fcd5abaff264259d2f44cad.png?v=1788339955&width=240",
    "key": "se|Roborock|roborock qrevo edge 2 flow",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1861,22 +1589,22 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0790/0774/4289/files/Total-Right-_-_01_84dfae20-b370-4d00-85f4-cd1411fc6d45.jpg?v=1772617823&width=240",
    "key": "se|Dreame|dreame aqua10 ultra track",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
    "market": "se",
    "store": "Dreame",
    "name": "Dreame L40s Pro Ultra",
-   "url": "https://se.dreametech.com/products/l40s-pro-ultra-robotdammsugare?variant=55709702291835",
+   "url": "https://se.dreametech.com/products/l40s-pro-ultra-robotdammsugare?variant=55709702324603",
    "price": 9990,
    "specs": {
     "pa": 19000
    },
-   "color": "black",
-   "img": "https://cdn.shopify.com/s/files/1/0790/0774/4289/files/1_L40S_Pro_Ultra-total-right.jpg?v=1756460320&width=240",
+   "color": "white",
+   "img": "https://cdn.shopify.com/s/files/1/0790/0774/4289/files/L40S_Pro_Ultra-total-right.jpg?v=1748318884&width=240",
    "key": "se|Dreame|dreame l40s pro ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1888,7 +1616,7 @@
    "color": "grey",
    "img": "https://cdn.shopify.com/s/files/1/0449/7604/6239/files/1_675cbe33-c4b4-475b-8cf9-d6e082e89394.png?v=1787404459&width=240",
    "key": "se|Roborock|roborock 650ml sportflaska real madrid",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1899,7 +1627,7 @@
    "price": 10990,
    "img": "https://cdn.shopify.com/s/files/1/0790/0774/4289/files/Dreame_X50_Ultra_Complete__Total-Right-_-_01.jpg?v=1764914996&width=240",
    "key": "se|Dreame|dreame x50 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1910,7 +1638,7 @@
    "price": 11199,
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/RV3020XEEUWH_01.jpg",
    "key": "se|Shark|rv3020xeeu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1924,7 +1652,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0790/0774/4289/files/SE_Dreame_L50_Ultra.jpg?v=1762426418&width=240",
    "key": "se|Dreame|dreame l50 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1936,7 +1664,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0449/7604/6239/files/3_35bdfa67-bc91-49e9-a422-15cd3edae26d.png?v=1788348643&width=240",
    "key": "se|Roborock|roborock saros 20 neo",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1952,7 +1680,7 @@
    "color": "silver",
    "img": "https://cdn.shopify.com/s/files/1/0449/7604/6239/files/Z70S_Set.png?v=1764859776&width=240",
    "key": "se|Roborock|roborock saros z70",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1967,7 +1695,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0449/7604/6239/files/BerylSW.png?v=1793886017&width=240",
    "key": "se|Roborock|roborock saros 20 flow spiraflow 2 0",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1982,7 +1710,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0790/0774/4289/files/X60_Ultra_White_Total-Right-_-_01_e12f73df-eb15-4f86-a8e0-64e83b2237e6.jpg?v=1774518901&width=240",
    "key": "se|Dreame|dreame x60 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -1996,7 +1724,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0449/7604/6239/files/01_d341d04e-9b81-454f-b02e-97064b8b6423.jpg?v=1760355996&width=240",
    "key": "se|Roborock|roborock qrevo curv 2 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -2008,7 +1736,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0449/7604/6239/files/VDS-SAROS20SNOICVIT.png?v=1786095335&width=240",
    "key": "se|Roborock|roborock saros 20 sonic",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -2019,7 +1747,7 @@
    "price": 16990,
    "img": "https://cdn.shopify.com/s/files/1/0449/7604/6239/files/1_dfaef277-1570-40a9-83cd-03cc857ea088.png?v=1774417969&width=240",
    "key": "se|Roborock|roborock saros 10r",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -2034,7 +1762,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0790/0774/4289/files/dreame-thumbnail-x60-pro-ultra-white-01.webp?v=1781143067&width=240",
    "key": "se|Dreame|dreame x60 pro ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "robot",
@@ -2049,18 +1777,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0790/0774/4289/files/Total-Right-Matrix10-Ultra.jpg?v=1780083742&width=240",
    "key": "se|Dreame|dreame matrix10 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "steam",
-   "market": "fr",
-   "store": "Shark",
-   "name": "Shark SteamPickUp SD200EU",
-   "url": "https://www.sharkninja.fr/balai-vapeur-pour-sols-durs-shark-steampickup-avec-aspiration-et-vapeur-sd200eu/SD200EU.html",
-   "price": 199.99,
-   "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/SD200EU_01.jpg",
-   "key": "fr|Shark|sd200eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "steam",
@@ -2071,7 +1788,7 @@
    "price": 179.99,
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/S6005EU_01.jpg",
    "key": "it|Shark|s6005eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2083,7 +1800,7 @@
    "was": 199,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/333a210957b504cf17c6c9d001dcc17e_825c083a-0968-48e6-a366-dd078f4cd106.png?v=1792746963&width=240",
    "key": "es|Tineco|tineco pure one a25",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2095,34 +1812,7 @@
    "was": 329,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/A50S_Plus_e1b06cd6-5dfd-4c20-88ec-9a76202ba0e6.png?v=1758791937&width=240",
    "key": "es|Tineco|tineco pure one a50s plus",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "es",
-   "store": "Shark",
-   "name": "Shark PowerPro IZ380EUT",
-   "url": "https://www.sharkninja.es/aspiradora-sin-cable-shark-powerpro-especial-mascotas/IZ380EUT.html",
-   "price": 279.99,
-   "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/IZ380EUT_01.jpg",
-   "key": "es|Shark|iz380eu",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "es",
-   "store": "Dreame",
-   "name": "Dreame V20 Pro-A",
-   "url": "https://es.dreametech.com/products/aspirador-sin-cable-v20-pro-a",
-   "price": 299,
-   "was": 399,
-   "specs": {
-    "pa": 24000,
-    "aw": 210
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0706/4489/1931/files/WideAngle-Multi-SurfaceBrush.png?v=1754376329&width=240",
-   "key": "es|Dreame|dreame v20 pro a",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2134,7 +1824,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/S70_cbc48a85-c76c-44ed-aab8-4cc4d4ce0988.png?v=1756360508&width=240",
    "key": "es|Tineco|tineco pure one s70",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2146,37 +1836,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/0e44a1e857d737112dc14a2239bda79c_062bea1b-0af4-4390-a9a2-0776001763e7.png?v=1766475691&width=240",
    "key": "es|Tineco|tineco pure one station 5 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "es",
-   "store": "Dreame",
-   "name": "Dreame Aqua Air-A",
-   "url": "https://es.dreametech.com/products/aspirador-fregona-aqua-air-a",
-   "price": 359,
-   "was": 499,
-   "specs": {
-    "pa": 20000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0706/4489/1931/files/AirTangleCut_Brush-_-_1.jpg?v=1787562766&width=240",
-   "key": "es|Dreame|dreame aqua air a",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "es",
-   "store": "Dreame",
-   "name": "Dreame Z30 Pro Aqua-A",
-   "url": "https://es.dreametech.com/products/aspirador-fregona-z30-pro-aqua-a",
-   "price": 379,
-   "was": 599,
-   "specs": {
-    "pa": 28000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0706/4489/1931/files/9-z30proaqua-A_-_1_d4698658-7415-414b-adc0-c3d779cec1cf.jpg?v=1775012731&width=240",
-   "key": "es|Dreame|dreame z30 pro aqua a",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2188,7 +1848,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/A90S_ab7253bb-5ea1-4902-8cf1-4dfd22eea431.png?v=1787559271&width=240",
    "key": "es|Tineco|tineco pure one a90s",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2199,7 +1859,7 @@
    "price": 399,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/333a210957b504cf17c6c9d001dcc17e_dda5b49d-f103-411d-b5fb-1edcaadf072f.png?v=1778742907&width=240",
    "key": "es|Tineco|tineco pure one a70s",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2210,23 +1870,7 @@
    "price": 399,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/S50PRO.png?v=1750387165&width=240",
    "key": "es|Tineco|tineco pure one s50 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "es",
-   "store": "Dreame",
-   "name": "Dreame V30",
-   "url": "https://es.dreametech.com/products/aspirador-sin-cable-v30",
-   "price": 429,
-   "was": 599,
-   "specs": {
-    "pa": 30000,
-    "aw": 330
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0706/4489/1931/files/WideAngle-Multi-Auto-AdjistingDeep-PileCarpetBrush-V30.png?v=1754377459&width=240",
-   "key": "es|Dreame|dreame v30",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2237,21 +1881,7 @@
    "price": 459,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/5482bfc8f58d1a52d68d020e7831b2f7.png?v=1753768172&width=240",
    "key": "es|Tineco|tineco pure one station 5 plus",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "es",
-   "store": "Dreame",
-   "name": "Dreame Aqua Air",
-   "url": "https://es.dreametech.com/products/aspirador-fregona-aqua-air",
-   "price": 499,
-   "specs": {
-    "pa": 20000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0706/4489/1931/files/AirTangleCut_Brush-_-_2_1.jpg?v=1787563545&width=240",
-   "key": "es|Dreame|dreame aqua air",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2266,18 +1896,7 @@
    "color": "white",
    "img": "https://cdn.shopify.com/s/files/1/0505/5224/2360/files/T221A-C28_DTC_richimage-03.png?v=1785826725&width=240",
    "key": "es|Eufy|eufy c28 omni",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "es",
-   "store": "Shark",
-   "name": "Shark PowerDetect Clean IP3258EUT",
-   "url": "https://www.sharkninja.es/aspiradora-sin-cable-shark-powerdetect-clean-empty-modelo-mascotas/IP3258EUT.html",
-   "price": 699.99,
-   "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/IP3258EUT_01.jpg",
-   "key": "es|Shark|ip3258eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2291,7 +1910,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0505/5224/2360/files/Group2147224598.png?v=1788920065&width=240",
    "key": "es|Eufy|eufy hydrojet s2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2302,18 +1921,7 @@
    "price": 129.99,
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/WV270EU_01.jpg",
    "key": "fr|Shark|wv270eu",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "fr",
-   "store": "Shark",
-   "name": "Shark Freestyle Max SV2002EU",
-   "url": "https://www.sharkninja.fr/aspirateur-sans-fil-shark-freestyle-max-multi-surfaces/SV2002EU.html",
-   "price": 129.99,
-   "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/SV2002EU_01.jpg",
-   "key": "fr|Shark|sv2002eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2324,18 +1932,7 @@
    "price": 199,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-pure-one-a25-aspirateur-balai-sans-fil-1779639.png?v=1781568073&width=240",
    "key": "fr|Tineco|tineco pure one a25",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "fr",
-   "store": "Shark",
-   "name": "Shark PowerPro IZ380EUT",
-   "url": "https://www.sharkninja.fr/aspirateur-balai-sans-fil-shark-powerpro-special-animaux-50-min-dautonomie/IZ380EUT.html",
-   "price": 199.99,
-   "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/IZ380EUT_01.jpg",
-   "key": "fr|Shark|iz380eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2347,7 +1944,7 @@
    "was": 399,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-pure-one-s50-pro-aspirateur-balai-sans-fil-8005689.png?v=1758943095&width=240",
    "key": "fr|Tineco|tineco pure one s50 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2359,7 +1956,7 @@
    "was": 329,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-pure-one-a50s-plus-aspirateur-balai-sans-fil-7436800.png?v=1758943095&width=240",
    "key": "fr|Tineco|tineco pure one a50s plus",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2371,7 +1968,7 @@
    "was": 399,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-pure-one-a70s-aspirateur-balai-sans-fil-9212567.png?v=1778088202&width=240",
    "key": "fr|Tineco|tineco pure one a70s",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2384,7 +1981,7 @@
    "color": "grey",
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-pure-one-s70-aspirateur-balai-sans-fil-6066717.png?v=1758943097&width=240",
    "key": "fr|Tineco|tineco pure one s70",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2399,7 +1996,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0916/7093/7905/files/HX1.png?v=1788257424&width=240",
    "key": "fr|Narwal|narwal v50",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2411,66 +2008,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-pure-one-station-5-pro-aspirateur-balai-sans-fil-avec-base-7395958.png?v=1769204894&width=240",
    "key": "fr|Tineco|tineco pure one station 5 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame R30",
-   "url": "https://fr.dreametech.com/products/aspirateur-sans-fil-r30",
-   "price": 349,
-   "specs": {
-    "aw": 190
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/WideAngle-Multi-SurfaceBrush-R30.png?v=1755571999&width=240",
-   "key": "fr|Dreame|dreame r30",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame Aqua Air-A",
-   "url": "https://fr.dreametech.com/products/aspirateur-laveur-aqua-air-a",
-   "price": 359,
-   "was": 499,
-   "specs": {
-    "pa": 20000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/AirTangleCut_Brush-_-_1.jpg?v=1787637247&width=240",
-   "key": "fr|Dreame|dreame aqua air a",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame Aqua Air",
-   "url": "https://fr.dreametech.com/products/aspirateur-laveur-aqua-air",
-   "price": 359,
-   "was": 499,
-   "specs": {
-    "pa": 20000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/AirTangleCut_Brush-_-_2_1.jpg?v=1787637248&width=240",
-   "key": "fr|Dreame|dreame aqua air",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame Z30 Pro Aqua-A",
-   "url": "https://fr.dreametech.com/products/aspirateur-balai-laveur-z30-pro-aqua-a",
-   "price": 379,
-   "was": 599,
-   "specs": {
-    "pa": 28000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/9-z30proaqua-A_-_1_f776f272-e902-403c-b86b-aad4de282d7f.jpg?v=1775093852&width=240",
-   "key": "fr|Dreame|dreame z30 pro aqua a",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2485,36 +2023,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0916/7093/7905/files/a9ae02309d4a05e199ed1745a08d66da.jpg?v=1772524826&width=240",
    "key": "fr|Narwal|narwal v40 station",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame V20 Pro-A",
-   "url": "https://fr.dreametech.com/products/aspirateur-sans-fil-v20-pro-a",
-   "price": 399,
-   "specs": {
-    "aw": 210
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/Wide_Angle-Multi-Surface_Brush-V20_Pro.png?v=1770274673&width=240",
-   "key": "fr|Dreame|dreame v20 pro a",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame V30",
-   "url": "https://fr.dreametech.com/products/aspirateur-sans-fil-v30",
-   "price": 429,
-   "was": 599,
-   "specs": {
-    "aw": 330
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/WideAngle-Multi-Auto-AdjistingDeep-PileCarpetBrush-V30.png?v=1755586514&width=240",
-   "key": "fr|Dreame|dreame v30",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2526,7 +2035,18 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-pure-one-a90s-aspirateur-balai-sans-fil-7585690.png?v=1761346349&width=240",
    "key": "fr|Tineco|tineco pure one a90s",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
+  },
+  {
+   "cat": "stick",
+   "market": "it",
+   "store": "Shark",
+   "name": "Shark Pet Tool CH950EUT",
+   "url": "https://www.sharkninja.it/aspirabriciole-senza-filo-shark-con-pet-tool/CH950EUT.html",
+   "price": 59.99,
+   "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/CH950EUT_01.jpg",
+   "key": "it|Shark|ch950eu",
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2537,7 +2057,18 @@
    "price": 99,
    "img": "https://cdn.shopify.com/s/files/1/0819/9159/8353/files/narwal-u50-aspirapolvere-per-materassi-incrementing-number-3729400.jpg?v=1796999950&width=240",
    "key": "it|Narwal|narwal u50",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
+  },
+  {
+   "cat": "stick",
+   "market": "it",
+   "store": "Shark",
+   "name": "Shark Freestyle Max SV2002EU",
+   "url": "https://www.sharkninja.it/aspirapolvere-senza-filo-shark-freestyle-max/SV2002EU.html",
+   "price": 99.99,
+   "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/SV2002EU_01.jpg",
+   "key": "it|Shark|sv2002eu",
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2549,7 +2080,7 @@
    "was": 199,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/333a210957b504cf17c6c9d001dcc17e_825c083a-0968-48e6-a366-dd078f4cd106.png?v=1792746963&width=240",
    "key": "it|Tineco|tineco pure one a25",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2560,21 +2091,7 @@
    "price": 129,
    "img": "https://cdn.shopify.com/s/files/1/0819/9159/8353/files/narwal-u50-pro-aspirapolvere-per-materassi-incrementing-number-7003359.jpg?v=1796999955&width=240",
    "key": "it|Narwal|narwal u50 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "it",
-   "store": "Dreame",
-   "name": "Dreame U10",
-   "url": "https://it.dreametech.com/products/aspirapolvere-senza-fili-dreame-u10",
-   "price": 149,
-   "specs": {
-    "aw": 100
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/U10.jpg?v=1764139747&width=240",
-   "key": "it|Dreame|dreame u10",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2586,7 +2103,7 @@
    "was": 299,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/A50S_Plus_e1b06cd6-5dfd-4c20-88ec-9a76202ba0e6.png?v=1758791937&width=240",
    "key": "it|Tineco|tineco pure one a50s plus",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2601,7 +2118,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0819/9159/8353/files/narwal-v50-cube-aspirapolvere-senza-fili-incrementing-number-2635077.png?v=1788464587&width=240",
    "key": "it|Narwal|narwal v50 cube",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2612,7 +2129,7 @@
    "price": 279.99,
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/IZ380EUT_01.jpg",
    "key": "it|Shark|iz380eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2624,7 +2141,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/S70_cbc48a85-c76c-44ed-aab8-4cc4d4ce0988.png?v=1756360508&width=240",
    "key": "it|Tineco|tineco pure one s70",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2636,81 +2153,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/0e44a1e857d737112dc14a2239bda79c_062bea1b-0af4-4390-a9a2-0776001763e7.png?v=1766475691&width=240",
    "key": "it|Tineco|tineco pure one station 5 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "it",
-   "store": "Dreame",
-   "name": "Dreame R30",
-   "url": "https://it.dreametech.com/products/aspirapolvere-senza-fili-r30",
-   "price": 349,
-   "specs": {
-    "aw": 190
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/WideAngle-Multi-SurfaceBrush-R30.png?v=1755572185&width=240",
-   "key": "it|Dreame|dreame r30",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "it",
-   "store": "Dreame",
-   "name": "Dreame Aqua Air",
-   "url": "https://it.dreametech.com/products/aspirapolvere-per-la-pulizia-a-umido-aqua-air",
-   "price": 359,
-   "was": 499,
-   "specs": {
-    "pa": 20000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/AirTangleCut_Brush-_-_2_1.jpg?v=1787637100&width=240",
-   "key": "it|Dreame|dreame aqua air",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "it",
-   "store": "Dreame",
-   "name": "Dreame Aqua Air-A",
-   "url": "https://it.dreametech.com/products/aspirapolvere-per-la-pulizia-a-umido-aqua-air-a",
-   "price": 359,
-   "was": 499,
-   "specs": {
-    "pa": 20000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/AirTangleCut_Brush-_-_1.jpg?v=1787637098&width=240",
-   "key": "it|Dreame|dreame aqua air a",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "it",
-   "store": "Dreame",
-   "name": "Dreame V20 Pro-A",
-   "url": "https://it.dreametech.com/products/aspirapolvere-senza-fili-v20-pro-a",
-   "price": 359,
-   "was": 399,
-   "specs": {
-    "aw": 210
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/Wide_Angle-Multi-Surface_Brush-V20_Pro.png?v=1770274848&width=240",
-   "key": "it|Dreame|dreame v20 pro a",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "it",
-   "store": "Dreame",
-   "name": "Dreame Z30 Pro Aqua-A",
-   "url": "https://it.dreametech.com/products/aspirapolvere-senza-fili-per-la-pulizia-a-umido-z30-pro-aqua-a",
-   "price": 399,
-   "was": 599,
-   "specs": {
-    "pa": 28000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/9-z30proaqua-A_-_1.jpg?v=1775097317&width=240",
-   "key": "it|Dreame|dreame z30 pro aqua a",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2721,7 +2164,7 @@
    "price": 399,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/333a210957b504cf17c6c9d001dcc17e_dda5b49d-f103-411d-b5fb-1edcaadf072f.png?v=1778742907&width=240",
    "key": "it|Tineco|tineco pure one a70s",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2732,7 +2175,7 @@
    "price": 399,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/S50PRO.png?v=1750387165&width=240",
    "key": "it|Tineco|tineco pure one s50 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2747,7 +2190,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0819/9159/8353/files/narwal-v40-station-aspirapolvere-senza-fili-incrementing-number-7291101.jpg?v=1773716762&width=240",
    "key": "it|Narwal|narwal v40 station",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2759,7 +2202,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/A90S_ab7253bb-5ea1-4902-8cf1-4dfd22eea431.png?v=1787559271&width=240",
    "key": "it|Tineco|tineco pure one a90s",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2770,21 +2213,7 @@
    "price": 459,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/5482bfc8f58d1a52d68d020e7831b2f7.png?v=1753768172&width=240",
    "key": "it|Tineco|tineco pure one station 5 plus",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "stick",
-   "market": "it",
-   "store": "Dreame",
-   "name": "Dreame V30",
-   "url": "https://it.dreametech.com/products/aspirapolvere-senza-fili-v30",
-   "price": 599,
-   "specs": {
-    "aw": 330
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/WideAngle-Multi-Auto-AdjistingDeep-PileCarpetBrush-V30.png?v=1755591791&width=240",
-   "key": "it|Dreame|dreame v30",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2799,7 +2228,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/Front.png?v=1787537862&width=240",
    "key": "pl|Dreame|dreame e10",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2811,7 +2240,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/Side-Multi-SurfaceBrush-_-V.webp?v=1762407975&width=240",
    "key": "pl|Dreame|dreame t30 flex",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2826,7 +2255,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/Wide-Angle-Main-Image-_13_2.png?v=1793354352&width=240",
    "key": "pl|Dreame|dreame v11 essential",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2841,7 +2270,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/Side-Multi-Surface-Brush-_-V_48770d8d-b152-479a-9828-78508342f7c5.jpg?v=1783593942&width=240",
    "key": "pl|Dreame|dreame r10s pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2853,7 +2282,7 @@
    "was": 1299,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/333a210957b504cf17c6c9d001dcc17e_9714f914-b5df-4026-9efe-cb33e8e99347.png?v=1773393351&width=240",
    "key": "pl|Tineco|tineco pure one s30 pro pet",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2864,7 +2293,7 @@
    "price": 799.99,
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/IZ380EUT_01.jpg",
    "key": "pl|Shark|iz380eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2879,7 +2308,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/R20___34.jpg?v=1774865373&width=240",
    "key": "pl|Dreame|dreame r20",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2894,7 +2323,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/Side-Omni-Brush.jpg?v=1783593725&width=240",
    "key": "pl|Dreame|dreame r10s pro aqua",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2909,7 +2338,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/WideAngle-Multi-SurfaceBrush_-_V.webp?v=1762413177&width=240",
    "key": "pl|Dreame|dreame z30",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2925,7 +2354,7 @@
    "color": "black",
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/1.webp?v=1762414928&width=240",
    "key": "pl|Dreame|dreame z30 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2940,7 +2369,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/compressed_image_ad01fc2d-4cf5-44cc-9b07-0f2c8385fd04.jpg?v=1781489634&width=240",
    "key": "pl|Dreame|dreame v30 essential",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2952,7 +2381,7 @@
    "was": 1699,
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/Airstation-1.png?v=1790217547&width=240",
    "key": "pl|Dreame|dreame air station",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2963,7 +2392,7 @@
    "price": 1499.99,
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/WD550EU_01",
    "key": "pl|Shark|wd550eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2975,7 +2404,7 @@
    "color": "grey",
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/IP3256EUT_01.jpg",
    "key": "pl|Shark|ip3256eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -2989,7 +2418,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/333a210957b504cf17c6c9d001dcc17e_2be9b20e-b7d3-4a75-af5e-197aec6fad7c.png?v=1784888900&width=240",
    "key": "pl|Tineco|tineco pure one a70s pet",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -3004,7 +2433,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/0e44a1e857d737112dc14a2239bda79c_5365f747-1141-4841-ac43-05d0dbd158d4.png?v=1767086839&width=240",
    "key": "pl|Tineco|tineco pure one s70",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -3015,7 +2444,7 @@
    "price": 1949.99,
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/WD563EU_01",
    "key": "pl|Shark|wd563eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -3026,7 +2455,7 @@
    "price": 1999,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/1_5a59f8b6-bacb-4919-ad2f-8c8178010c2b.png?v=1784884789&width=240",
    "key": "pl|Tineco|tineco pure one station 5 plus",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -3037,7 +2466,7 @@
    "price": 1999.99,
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/IP3257EUT_01.jpg",
    "key": "pl|Shark|ip3257eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -3048,7 +2477,7 @@
    "price": 2199,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/eba4bf5c1471e134c21f2cb2930db47f.jpg?v=1772530849&width=240",
    "key": "pl|Tineco|tineco pure one station 5 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -3059,7 +2488,7 @@
    "price": 2399.99,
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/WD562EU_01",
    "key": "pl|Shark|wd562eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "stick",
@@ -3070,7 +2499,7 @@
    "price": 3499,
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/IZ380EUT_01.jpg",
    "key": "se|Shark|iz380eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3085,7 +2514,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/4_9c5947f2-4dc9-4509-b499-503bdb4e3c1c.png?v=1784013777&width=240",
    "key": "es|Roborock|roborock f25 gt gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3097,7 +2526,7 @@
    "was": 399,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/FLOORONEi6Stretch.png?v=1754372387&width=240",
    "key": "es|Tineco|tineco floor one i6 stretch",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3109,7 +2538,7 @@
    "was": 249,
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/Set_F25Pure.png?v=1796635058&width=240",
    "key": "es|Roborock|roborock f25 pure",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3121,21 +2550,7 @@
    "was": 449,
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/F25_XT_Set.png?v=1761128632&width=240",
    "key": "es|Roborock|roborock f25 xt",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "wet",
-   "market": "es",
-   "store": "Dreame",
-   "name": "Dreame G12 Pro Flex",
-   "url": "https://es.dreametech.com/products/aspirador-en-seco-y-humedo-g12-pro-flex",
-   "price": 229,
-   "specs": {
-    "pa": 23000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0706/4489/1931/files/WideAngle-MainImage-_2.png?v=1792051311&width=240",
-   "key": "es|Dreame|dreame g12 pro flex",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3147,7 +2562,7 @@
    "was": 349,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/Stretch_S6.png?v=1750041661&width=240",
    "key": "es|Tineco|tineco floor one stretch s6",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3158,7 +2573,7 @@
    "price": 259,
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/F25_Set.png?v=1756976556&width=240",
    "key": "es|Roborock|roborock f25",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3170,7 +2585,7 @@
    "was": 399,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/333a210957b504cf17c6c9d001dcc17e_c1fc0be6-7578-4552-b9d6-3bfdbaffb192.png?v=1761202070&width=240",
    "key": "es|Tineco|tineco floor one s6 stretch steam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3182,22 +2597,7 @@
    "was": 449,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/0e44a1e857d737112dc14a2239bda79c_d085f35d-8b60-42b7-a8e8-51e8ec453eb9.png?v=1760082221&width=240",
    "key": "es|Tineco|tineco floor one switch s6 stretch breeze",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "wet",
-   "market": "es",
-   "store": "Dreame",
-   "name": "Dreame T14 Pro",
-   "url": "https://es.dreametech.com/products/aspirador-en-seco-y-humedo-t14-pro",
-   "price": 299,
-   "was": 399,
-   "specs": {
-    "pa": 25000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0706/4489/1931/files/Wide_Angle-Main_Image-__W2629L_1_00091.png?v=1788855862&width=240",
-   "key": "es|Dreame|dreame t14 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3208,7 +2608,7 @@
    "price": 299,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/1_1.png?v=1794209521&width=240",
    "key": "es|Tineco|tineco floor one i7 hotwash",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3220,7 +2620,7 @@
    "was": 399,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/48d473035182d0b650a48f0877293a53.png?v=1753768087&width=240",
    "key": "es|Tineco|tineco floor one s7 stretch ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3231,7 +2631,7 @@
    "price": 309,
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/20260610-104540.jpg?v=1781059731&width=240",
    "key": "es|Roborock|roborock f25 gt gen2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3243,7 +2643,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/S9Master.png?v=1762914716&width=240",
    "key": "es|Tineco|tineco floor one s9 master",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3255,7 +2655,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/png_c72f221b-fc97-44bd-8cc2-2cd0f132f7c1.png?v=1778134153&width=240",
    "key": "es|Tineco|tineco floor one s7 stretch turbo",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3267,7 +2667,7 @@
    "was": 649,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/d2cec32f2d307723f1abbddf30609ba1.png?v=1761029366&width=240",
    "key": "es|Tineco|tineco floor one s7 stretch steam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3279,7 +2679,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/1_9de030b1-1116-4b29-8798-b26921491e72.png?v=1763102129&width=240",
    "key": "es|Tineco|tineco floor one switch s6 stretch",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3294,7 +2694,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/adbd64503fcd5abaff264259d2f44cad.png?v=1792391231&width=240",
    "key": "es|Roborock|roborock f25 lite tu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3309,7 +2709,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/2_04102020-afb5-46d2-9008-4055529ad8f3.png?v=1783925222&width=240",
    "key": "es|Roborock|roborock f25 steam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3323,7 +2723,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/img_v3_0217r_a9b065b2-934a-45c7-91ce-81bc0ea90beg_37d63dd3-dcd1-46d4-82f4-0fb163708e9d.jpg?v=1796638812&width=240",
    "key": "es|Roborock|roborock f25 lt gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3334,7 +2734,7 @@
    "price": 349.99,
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/F25_LT_Set.png?v=1761126288&width=240",
    "key": "es|Roborock|roborock f25 bx",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3346,7 +2746,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/0e44a1e857d737112dc14a2239bda79c_bca1582c-1d61-473d-8eba-8e4d3882c15a.png?v=1776823893&width=240",
    "key": "es|Tineco|tineco floor one i7 fold",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3361,7 +2761,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/4_cdbbbfd3-1d50-44ce-80b3-16ca4a6ccde0.jpg?v=1789730717&width=240",
    "key": "es|Roborock|roborock f25 pro turbo",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3375,7 +2775,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/20260901-145848.png?v=1791428953&width=240",
    "key": "es|Roborock|roborock f25 bx gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3387,7 +2787,7 @@
    "was": 649,
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/F25_ACE_Combo_Set.png?v=1756977077&width=240",
    "key": "es|Roborock|roborock f25 ace",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3399,7 +2799,7 @@
    "was": 599,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/1_8813d309-f704-4f4c-9df6-d9ddb30fc3f1.png?v=1758692219&width=240",
    "key": "es|Tineco|tineco floor one switch s7 stretch",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3411,7 +2811,7 @@
    "was": 749,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/333a210957b504cf17c6c9d001dcc17e_3e72e5a7-2ae1-40d6-960d-369e2ed7df9e.png?v=1776922922&width=240",
    "key": "es|Tineco|tineco floor one s9 artist turbo",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3423,7 +2823,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/10fb289cbb5cb43e018bff46aaf031ae.png?v=1763014902&width=240",
    "key": "es|Tineco|tineco floor one s9 artist",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3435,7 +2835,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/Yaoguang_Set.png?v=1760430216&width=240",
    "key": "es|Roborock|roborock f25 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3447,7 +2847,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/1500_1500.png?v=1792382401&width=240",
    "key": "es|Roborock|roborock f25 pro turbo 5 i 1",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3461,7 +2861,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/img_v3_0216b_28dd5e6f-f6cd-489d-b5bb-b003451b3feg.jpg?v=1791861745&width=240",
    "key": "es|Roborock|roborock 1 f25 lite",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3472,7 +2872,7 @@
    "price": 499.99,
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/F25_ALT_Set.png?v=1756976835&width=240",
    "key": "es|Roborock|roborock f25 alt",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3484,7 +2884,7 @@
    "was": 599,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/S7_Hotjet_S9_Maeter.png?v=1796190737&width=240",
    "key": "es|Tineco|tineco floor one s7 hotjet",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3496,7 +2896,7 @@
    "was": 599,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/0.png?v=1792657600&width=240",
    "key": "es|Tineco|tineco floor one s7 suite",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3508,7 +2908,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/S9-Artist-Boost-Steam_1599d394-e33d-4fba-8b2b-6aaddc1cf908.png?v=1787905240&width=240",
    "key": "es|Tineco|tineco floor one s9 artist boost steam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3520,7 +2920,7 @@
    "was": 799,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/5e903307b7232a5e7a683c468357a763.png?v=1772676453&width=240",
    "key": "es|Tineco|tineco floor one s9 scientist",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3532,7 +2932,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/S7_Super_Steam.png?v=1796454077&width=240",
    "key": "es|Tineco|tineco floor one s7 supersteam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3544,7 +2944,7 @@
    "was": 849,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/d2f37f97c95d2bb80864d932bc7a5561.png?v=1762914249&width=240",
    "key": "es|Tineco|tineco floor one s9 artist steam pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3558,7 +2958,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/img_v3_0216b_661f557f-63a3-42ff-9ed5-cdc4935c3efg.jpg?v=1791861890&width=240",
    "key": "es|Roborock|roborock 1 f25 pro turbo",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3570,7 +2970,7 @@
    "was": 899,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/333a210957b504cf17c6c9d001dcc17e_f5ba3e4b-6a79-4d95-9f5f-fcacf5b2499d.png?v=1776907656&width=240",
    "key": "es|Tineco|tineco floor one station s9 artist",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3581,7 +2981,7 @@
    "price": 799,
    "img": "https://cdn.shopify.com/s/files/1/0258/1895/5881/files/02_b8ff8f54-675f-4b11-aaa4-08fb85b78051.jpg?v=1794392655&width=240",
    "key": "es|Roborock|roborock f25 ultra steam gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3593,7 +2993,7 @@
    "was": 849,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/S9ArtistSuperSteam.png?v=1797230784&width=240",
    "key": "es|Tineco|tineco floor one s9 artist supersteam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3608,18 +3008,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/1_df3f5e27-e500-46b9-ae4d-9752ed912fb4.jpg?v=1781174908&width=240",
    "key": "fr|Roborock|roborock f25 gt gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "wet",
-   "market": "fr",
-   "store": "Shark",
-   "name": "Shark HydroVac WD210EU",
-   "url": "https://www.sharkninja.fr/aspirateur-laveur-sans-fil-shark-hydrovac-pour-sols-durs-et-moquettes/WD210EU.html",
-   "price": 159.99,
-   "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/WD210EU_01.jpg",
-   "key": "fr|Shark|wd210eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3631,7 +3020,7 @@
    "was": 399,
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/F25_700x700_180a5daa-6120-450b-930f-7bfcab170ea3.webp?v=1748598249&width=240",
    "key": "fr|Roborock|roborock f25",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3643,7 +3032,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-stretch-s6-aspirateur-eau-et-poussiere-laveur-de-sols-9012241.png?v=1758943095&width=240",
    "key": "fr|Tineco|tineco floor one stretch s6",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3655,7 +3044,7 @@
    "was": 249,
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/F25Pure.png?v=1796635550&width=240",
    "key": "fr|Roborock|roborock f25 pure",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3667,7 +3056,7 @@
    "was": 449,
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/F25_XT_Set.png?v=1761555253&width=240",
    "key": "fr|Roborock|roborock f25 xt",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3679,7 +3068,7 @@
    "was": 399,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-i6-max-pro-aspirateur-laveur-sec-et-humide-8551965.png?v=1776496694&width=240",
    "key": "fr|Tineco|tineco floor one i6 max pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3691,36 +3080,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/333a210957b504cf17c6c9d001dcc17e.png?v=1761533879&width=240",
    "key": "fr|Tineco|tineco floor one s6 stretch steam",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "wet",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame H14 AE",
-   "url": "https://fr.dreametech.com/products/dreame-h14-ae-aspirateur-laveur",
-   "price": 239,
-   "was": 319,
-   "specs": {
-    "pa": 18000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/Wide-Angle-Main-Image_914bb861-bf16-4c65-9cf2-8735f7957411.png?v=1752737867&width=240",
-   "key": "fr|Dreame|dreame h14 ae",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "wet",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame G12 Pro Flex",
-   "url": "https://fr.dreametech.com/products/dreame-g12-pro-flex-aspirateur-laveur",
-   "price": 249,
-   "specs": {
-    "pa": 23000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/WideAngle-MainImage-_2.png?v=1792050279&width=240",
-   "key": "fr|Dreame|dreame g12 pro flex",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3732,7 +3092,7 @@
    "was": 399,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-i7-hotwash-aspirateur-laveur-3402728.png?v=1794494109&width=240",
    "key": "fr|Tineco|tineco floor one i7 hotwash",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3744,7 +3104,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-i7-fold-aspirateur-sec-et-humide-sans-fil-3199240.png?v=1776331273&width=240",
    "key": "fr|Tineco|tineco floor one i7 fold",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3755,7 +3115,7 @@
    "price": 249.99,
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/WD550EU_01",
    "key": "fr|Shark|wd550eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3767,22 +3127,7 @@
    "was": 499.99,
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/F25_ALT_Set.png?v=1756899778&width=240",
    "key": "fr|Roborock|roborock f25 alt",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "wet",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame T14 Pro",
-   "url": "https://fr.dreametech.com/products/aspirateur-laveur-dreame-t14-pro",
-   "price": 299,
-   "was": 399,
-   "specs": {
-    "pa": 25000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/Wide_Angle-Main_Image-__W2629L_1_00091.png?v=1788851534&width=240",
-   "key": "fr|Dreame|dreame t14 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3794,7 +3139,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-s7-stretch-ultra-aspirateur-sec-et-humide-sans-fil-8831768.png?v=1758943095&width=240",
    "key": "fr|Tineco|tineco floor one s7 stretch ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3806,7 +3151,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/S9MASTER.png?v=1778293177&width=240",
    "key": "fr|Tineco|tineco floor one s9 master",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3821,7 +3166,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/01.png?v=1768285032&width=240",
    "key": "fr|Roborock|roborock f25 ace pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3836,7 +3181,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/adbd64503fcd5abaff264259d2f44cad.png?v=1792392785&width=240",
    "key": "fr|Roborock|roborock f25 lite votre",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3851,19 +3196,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/2_53682823-00a7-45b7-805a-175659b5a73d.png?v=1783335449&width=240",
    "key": "fr|Roborock|roborock f25 steam",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "wet",
-   "market": "fr",
-   "store": "Dreame",
-   "name": "Dreame H15 Pro Heat",
-   "url": "https://fr.dreametech.com/products/aspirateur-laveur-h15-pro-heat",
-   "price": 349,
-   "was": 599,
-   "img": "https://cdn.shopify.com/s/files/1/0669/4387/7400/files/Wide_Angle-Main_Image_h15ph-1.jpg?v=1772527302&width=240",
-   "key": "fr|Dreame|dreame h15 pro heat",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3874,7 +3207,7 @@
    "price": 349.99,
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/WD563EU_01",
    "key": "fr|Shark|wd563eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3886,7 +3219,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-s7-stretch-turbo-aspirateur-laveur-8308757.png?v=1781568067&width=240",
    "key": "fr|Tineco|tineco floor one s7 stretch turbo",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3901,7 +3234,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/2_15e0f0ce-b8c2-4e03-aeb0-7be7c6055d98.png?v=1789882885&width=240",
    "key": "fr|Roborock|roborock f25 pro turbo",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3913,7 +3246,7 @@
    "was": 749,
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/F25_ACE_Combo_Set.png?v=1762140307&width=240",
    "key": "fr|Roborock|roborock f25 ace 5 en 1",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3927,7 +3260,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/20260901-145848.png?v=1792047506&width=240",
    "key": "fr|Roborock|roborock f25 bx gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3939,7 +3272,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/2000_2000-0_e9c122b8-192b-4fa2-8fe2-eafa1cce539a.png?v=1772679465&width=240",
    "key": "fr|Roborock|roborock f25 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3951,7 +3284,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-s7-stretch-steam-aspirateur-balai-vapeur-sans-fil-tout-en-un-2302528.png?v=1761097899&width=240",
    "key": "fr|Tineco|tineco floor one s7 stretch steam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3963,7 +3296,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-s9-artist-aspirateur-laveur-1521798.png?v=1761263535&width=240",
    "key": "fr|Tineco|tineco floor one s9 artist",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3975,7 +3308,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-switch-s6-stretch-aspirateur-laveur-sec-et-humide-9345645.png?v=1758943095&width=240",
    "key": "fr|Tineco|tineco floor one switch s6 stretch",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3987,7 +3320,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-switch-s7-stretch-nettoyeur-multifonction-5-en-1-5438605.png?v=1755793465&width=240",
    "key": "fr|Tineco|tineco floor one switch s7 stretch",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -3998,7 +3331,7 @@
    "price": 449.99,
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/WD562EU_01",
    "key": "fr|Shark|wd562eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4010,7 +3343,7 @@
    "was": 749,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-s9-artist-turbo-aspirateur-laveur-5723624.png?v=1776993741&width=240",
    "key": "fr|Tineco|tineco floor one s9 artist turbo",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4022,7 +3355,7 @@
    "was": 599,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-s7-suite-aspirateur-laveur-3476454.png?v=1794245888&width=240",
    "key": "fr|Tineco|tineco floor one s7 suite",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4034,7 +3367,7 @@
    "was": 799,
    "img": "https://cdn.shopify.com/s/files/1/0250/5552/6957/files/01_7e1dd9cb-796f-4997-a32b-6666cd142aa8.jpg?v=1793602618&width=240",
    "key": "fr|Roborock|roborock f25 ultra steam gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4045,7 +3378,7 @@
    "price": 599,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-s7-hotjet-aspirateur-laveur-8432557.png?v=1796399953&width=240",
    "key": "fr|Tineco|tineco floor one s7 hotjet",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4057,7 +3390,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-s9-artist-boost-steam-aspirateur-laveur-8265342.png?v=1788196868&width=240",
    "key": "fr|Tineco|tineco floor one s9 artist boost steam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4069,7 +3402,7 @@
    "was": 799,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-s9-scientist-aspirateur-laveur-7666477.png?v=1781568068&width=240",
    "key": "fr|Tineco|tineco floor one s9 scientist",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4081,7 +3414,7 @@
    "was": 899,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-station-s9-artist-aspirateur-laveur-sans-fil-3263187.png?v=1776993741&width=240",
    "key": "fr|Tineco|tineco floor one station s9 artist",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4093,7 +3426,7 @@
    "was": 849,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-s9-artist-steam-pro-aspirateur-laveur-9755776.png?v=1762989858&width=240",
    "key": "fr|Tineco|tineco floor one s9 artist steam pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4104,7 +3437,7 @@
    "price": 699,
    "img": "https://cdn.shopify.com/s/files/1/0628/8169/3935/files/tineco-floor-one-s7-supersteam-aspirateur-laveur-5180070.png?v=1796399954&width=240",
    "key": "fr|Tineco|tineco floor one s7 supersteam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4119,7 +3452,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/4_991ccc8f-9b15-461e-9b35-fb6b99c1b4b7.png?v=1783564964&width=240",
    "key": "it|Roborock|roborock f25 gt gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4131,7 +3464,7 @@
    "was": 299,
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/F25GT.png?v=1769606766&width=240",
    "key": "it|Roborock|roborock f25 gt",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4143,7 +3476,7 @@
    "was": 399,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/FLOORONEi6Stretch.png?v=1754372387&width=240",
    "key": "it|Tineco|tineco floor one i6 stretch",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4155,7 +3488,7 @@
    "was": 249,
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/Set_F25Pure.png?v=1796366056&width=240",
    "key": "it|Roborock|roborock f25 pure",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4167,7 +3500,7 @@
    "was": 399,
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/F25-pp-0.jpg?v=1739185549&width=240",
    "key": "it|Roborock|roborock f25",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4179,21 +3512,7 @@
    "was": 449,
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/F25XT_Set_2572a24b-12a8-454c-8d06-8473fba41965.png?v=1757038507&width=240",
    "key": "it|Roborock|roborock f25 xt",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "wet",
-   "market": "it",
-   "store": "Dreame",
-   "name": "Dreame G12 Pro Flex",
-   "url": "https://it.dreametech.com/products/aspirapolvere-lavapavimenti-dreame-g12-pro-flex",
-   "price": 229,
-   "specs": {
-    "pa": 23000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/WideAngle-MainImage-_2.png?v=1792051080&width=240",
-   "key": "it|Dreame|dreame g12 pro flex",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4205,18 +3524,7 @@
    "was": 349,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/Stretch_S6.png?v=1750041661&width=240",
    "key": "it|Tineco|tineco floor one stretch s6",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "wet",
-   "market": "it",
-   "store": "Shark",
-   "name": "Shark HydroVac WD210EU",
-   "url": "https://www.sharkninja.it/lavapavimenti-senza-filo-shark-hydrovac/WD210EU.html",
-   "price": 229.99,
-   "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/WD210EU_01.jpg",
-   "key": "it|Shark|wd210eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4228,7 +3536,7 @@
    "was": 499.99,
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/F25ALT_Set.png?v=1770286970&width=240",
    "key": "it|Roborock|roborock f25 alt",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4240,7 +3548,7 @@
    "was": 399,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/333a210957b504cf17c6c9d001dcc17e_c1fc0be6-7578-4552-b9d6-3bfdbaffb192.png?v=1761202070&width=240",
    "key": "it|Tineco|tineco floor one s6 stretch steam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4252,7 +3560,7 @@
    "was": 449,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/0e44a1e857d737112dc14a2239bda79c_d085f35d-8b60-42b7-a8e8-51e8ec453eb9.png?v=1760082221&width=240",
    "key": "it|Tineco|tineco floor one switch s6 stretch breeze",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4263,7 +3571,7 @@
    "price": 299,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/1_1.png?v=1794209521&width=240",
    "key": "it|Tineco|tineco floor one i7 hotwash",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4275,7 +3583,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/48d473035182d0b650a48f0877293a53.png?v=1753768087&width=240",
    "key": "it|Tineco|tineco floor one s7 stretch ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4287,7 +3595,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/S9Master.png?v=1762914716&width=240",
    "key": "it|Tineco|tineco floor one s9 master",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4302,7 +3610,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/2_c4a60f37-2295-4be6-a537-8539b2c751b1.png?v=1783680393&width=240",
    "key": "it|Roborock|roborock f25 steam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4314,7 +3622,7 @@
    "was": 649,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/d2cec32f2d307723f1abbddf30609ba1.png?v=1761029366&width=240",
    "key": "it|Tineco|tineco floor one s7 stretch steam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4329,34 +3637,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/adbd64503fcd5abaff264259d2f44cad_1212e7f8-b9ea-4dd5-93f8-17ec3b4bc966.png?v=1792129892&width=240",
    "key": "it|Roborock|roborock f25 lite",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "wet",
-   "market": "it",
-   "store": "Dreame",
-   "name": "Dreame T14 Pro",
-   "url": "https://it.dreametech.com/products/aspirapolvere-lavapavimenti-dreame-t14-pro",
-   "price": 349,
-   "was": 399,
-   "specs": {
-    "pa": 25000
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/Wide_Angle-Main_Image-__W2629L_1_00091.png?v=1788855390&width=240",
-   "key": "it|Dreame|dreame t14 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "wet",
-   "market": "it",
-   "store": "Dreame",
-   "name": "Dreame H15 Pro Heat",
-   "url": "https://it.dreametech.com/products/aspirapolvere-lavapavimenti-h15-pro-heat",
-   "price": 349,
-   "was": 599,
-   "img": "https://cdn.shopify.com/s/files/1/0619/7228/3618/files/Wide_Angle-Main_Image_h15ph-1.jpg?v=1772591943&width=240",
-   "key": "it|Dreame|dreame h15 pro heat",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4368,7 +3649,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/png_c72f221b-fc97-44bd-8cc2-2cd0f132f7c1.png?v=1778134153&width=240",
    "key": "it|Tineco|tineco floor one s7 stretch turbo",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4380,7 +3661,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/1_9de030b1-1116-4b29-8798-b26921491e72.png?v=1763102129&width=240",
    "key": "it|Tineco|tineco floor one switch s6 stretch",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4394,7 +3675,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/2_369a3b2d-43bf-4f17-8cf8-030b297cda9c.png?v=1791429295&width=240",
    "key": "it|Roborock|roborock f25 lt gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4406,7 +3687,7 @@
    "was": 499,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/0e44a1e857d737112dc14a2239bda79c_bca1582c-1d61-473d-8eba-8e4d3882c15a.png?v=1776823893&width=240",
    "key": "it|Tineco|tineco floor one i7 fold",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4421,7 +3702,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/1_fa950560-14b9-4a36-8755-ee6ce50fed25.png?v=1789528466&width=240",
    "key": "it|Roborock|roborock f25 pro turbo",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4435,7 +3716,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/20260901-145848.png?v=1791428504&width=240",
    "key": "it|Roborock|roborock f25 bx gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4447,19 +3728,7 @@
    "was": 649,
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/F25ACECombo_Set_578f9e1f-7a23-4059-ae42-3a1e525ce7a5.png?v=1770287116&width=240",
    "key": "it|Roborock|roborock f25 ace 5 in 1",
-   "seen": "2026-12-18T10:46:41.529Z"
-  },
-  {
-   "cat": "wet",
-   "market": "it",
-   "store": "Roborock",
-   "name": "Roborock F25 Ultra",
-   "url": "https://it.roborock.com/products/roborock-f25-ultra",
-   "price": 399,
-   "was": 699,
-   "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/Yaoguang_Set-EU.png?v=1760425800&width=240",
-   "key": "it|Roborock|roborock f25 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4471,7 +3740,7 @@
    "was": 599,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/1_8813d309-f704-4f4c-9df6-d9ddb30fc3f1.png?v=1758692219&width=240",
    "key": "it|Tineco|tineco floor one switch s7 stretch",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4483,7 +3752,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/10fb289cbb5cb43e018bff46aaf031ae.png?v=1763014902&width=240",
    "key": "it|Tineco|tineco floor one s9 artist",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4495,7 +3764,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/S9-Artist-Boost-Steam_1599d394-e33d-4fba-8b2b-6aaddc1cf908.png?v=1787905240&width=240",
    "key": "it|Tineco|tineco floor one s9 artist boost steam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4507,7 +3776,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/1500_1500_5cad7516-e079-46c5-a649-a09d933d978f.png?v=1792059127&width=240",
    "key": "it|Roborock|roborock f25 pro turbo 5",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4519,7 +3788,7 @@
    "was": 599,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/S7_Hotjet_S9_Maeter.png?v=1796190737&width=240",
    "key": "it|Tineco|tineco floor one s7 hotjet",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4530,7 +3799,7 @@
    "price": 599,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/0.png?v=1792657600&width=240",
    "key": "it|Tineco|tineco floor one s7 suite",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4542,7 +3811,7 @@
    "was": 799,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/5e903307b7232a5e7a683c468357a763.png?v=1772676453&width=240",
    "key": "it|Tineco|tineco floor one s9 scientist",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4554,7 +3823,7 @@
    "was": 799,
    "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/02_afad989f-2690-41c0-b40d-8a13563355c1.jpg?v=1793953021&width=240",
    "key": "it|Roborock|roborock f25 ultra steam gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4566,7 +3835,7 @@
    "was": 699,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/S7_Super_Steam.png?v=1796454077&width=240",
    "key": "it|Tineco|tineco floor one s7 supersteam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4578,7 +3847,7 @@
    "was": 849,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/d2f37f97c95d2bb80864d932bc7a5561.png?v=1762914249&width=240",
    "key": "it|Tineco|tineco floor one s9 artist steam pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4590,7 +3859,7 @@
    "was": 899,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/333a210957b504cf17c6c9d001dcc17e_f5ba3e4b-6a79-4d95-9f5f-fcacf5b2499d.png?v=1776907656&width=240",
    "key": "it|Tineco|tineco floor one station s9 artist",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4601,7 +3870,18 @@
    "price": 749,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/333a210957b504cf17c6c9d001dcc17e_3e72e5a7-2ae1-40d6-960d-369e2ed7df9e.png?v=1776922922&width=240",
    "key": "it|Tineco|tineco floor one s9 artist turbo",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
+  },
+  {
+   "cat": "wet",
+   "market": "it",
+   "store": "Roborock",
+   "name": "Roborock F25 Ultra",
+   "url": "https://it.roborock.com/products/roborock-f25-ultra-1",
+   "price": 799,
+   "img": "https://cdn.shopify.com/s/files/1/0755/2660/3035/files/Frame41.jpg?v=1760423755&width=240",
+   "key": "it|Roborock|roborock f25 ultra",
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4613,7 +3893,7 @@
    "was": 849,
    "img": "https://cdn.shopify.com/s/files/1/0551/9032/3355/files/S9ArtistSuperSteam.png?v=1797230784&width=240",
    "key": "it|Tineco|tineco floor one s9 artist supersteam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4628,7 +3908,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/Total-Side-01-_-_01.jpg?v=1782699731&width=240",
    "key": "pl|Dreame|dreame n10",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4640,7 +3920,7 @@
    "was": 599,
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/45_totheleft-_45.jpg?v=1782700309&width=240",
    "key": "pl|Dreame|dreame n20 steam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4652,7 +3932,7 @@
    "was": 1699,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/333a210957b504cf17c6c9d001dcc17e_41a2c0b7-944d-4ba8-997a-dec485c4d1a3.png?v=1773628726&width=240",
    "key": "pl|Tineco|tineco floor one stretch s6",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4663,7 +3943,7 @@
    "price": 749.99,
    "img": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/WD210EU_01.jpg",
    "key": "pl|Shark|wd210eu",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4677,7 +3957,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/3-1.jpg?v=1781518239&width=240",
    "key": "pl|Roborock|roborock f25 gt gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4689,7 +3969,7 @@
    "was": 999,
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/F25GT_Set_1.png?v=1769653552&width=240",
    "key": "pl|Roborock|roborock f25 gt",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4704,7 +3984,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/01.png?v=1768369891&width=240",
    "key": "pl|Roborock|roborock f25 ace pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4716,7 +3996,7 @@
    "was": 1899,
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/F25XT_Set.png?v=1763883369&width=240",
    "key": "pl|Roborock|roborock f25 xt",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4731,7 +4011,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/H14AE.png?v=1790762146&width=240",
    "key": "pl|Dreame|dreame h14 ae",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4743,7 +4023,7 @@
    "was": 1699,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/f3dd805024b678701173a47d19aa5279.png?v=1794201316&width=240",
    "key": "pl|Tineco|tineco floor one i7 hotwash plus",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4755,7 +4035,7 @@
    "was": 2219,
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/F25ALT_Set.png?v=1757038454&width=240",
    "key": "pl|Roborock|roborock f25 alt",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4767,7 +4047,7 @@
    "was": 1999,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/333a210957b504cf17c6c9d001dcc17e_d3ebb35f-32a8-45bb-80d6-8dd7f0933485.png?v=1785116886&width=240",
    "key": "pl|Tineco|tineco floor one s6 stretch steam plus",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4783,7 +4063,7 @@
    "color": "gold",
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/0e44a1e857d737112dc14a2239bda79c_9accaebc-9153-4a89-a3f4-8cfff03dd5a2.png?v=1773025300&width=240",
    "key": "pl|Tineco|tineco floor one s5 stretch gold",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4795,7 +4075,7 @@
    "was": 2499,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/333a210957b504cf17c6c9d001dcc17e_cd5312ea-91d5-4365-8455-1125ba45dbc9.png?v=1772679552&width=240",
    "key": "pl|Tineco|tineco floor one s7 artist premium",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4807,7 +4087,7 @@
    "was": 2599,
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/F25ACECombo_Set.png?v=1757038330&width=240",
    "key": "pl|Roborock|roborock f25 ace",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4822,7 +4102,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/Wide_Angle-Main_Image-_-1.jpg?v=1774947579&width=240",
    "key": "pl|Dreame|dreame h15 pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4834,7 +4114,7 @@
    "was": 2999,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/0e44a1e857d737112dc14a2239bda79c_896b06b7-6304-4bb6-9697-6f6a920c32ec.png?v=1786350041&width=240",
    "key": "pl|Tineco|tineco floor one s7 fold elite",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4846,7 +4126,7 @@
    "was": 2299,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/01.png?v=1784884856&width=240",
    "key": "pl|Tineco|tineco floor one s7 stretch",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4858,7 +4138,7 @@
    "was": 2499,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/1_73714301-e706-4fb0-8850-d71b077bd689.png?v=1774001615&width=240",
    "key": "pl|Tineco|tineco floor one switch s6 stretch plus",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4870,7 +4150,7 @@
    "was": 3299,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/0e44a1e857d737112dc14a2239bda79c_e51d1fdf-8ef8-4501-8038-8f3d729cf936.png?v=1772272978&width=240",
    "key": "pl|Tineco|tineco floor one s9 artist premium",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4882,7 +4162,7 @@
    "was": 2799,
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/Frame102_6208ae70-8384-47aa-8205-4cd8fd6672a9.jpg?v=1760499678&width=240",
    "key": "pl|Roborock|roborock f25 ultra",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4896,7 +4176,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/1_bf63b18f-e363-4d0f-8419-61d6df002e90.jpg?v=1791442891&width=240",
    "key": "pl|Roborock|roborock f25 pro turbo",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4910,7 +4190,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/3_50b26d91-ce4f-43a6-8a5f-8ec49855d5d1.jpg?v=1783924204&width=240",
    "key": "pl|Roborock|roborock f25 steam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4923,7 +4203,7 @@
    "color": "gold",
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/0.jpg?v=1772533773&width=240",
    "key": "pl|Tineco|tineco floor one s7 max gold",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4935,7 +4215,7 @@
    "was": 3399,
    "img": "https://cdn.shopify.com/s/files/1/0712/5752/2362/files/PackageList_320223d2-dc4d-4752-832d-fc364b779b3b.webp?v=1762416011&width=240",
    "key": "pl|Dreame|dreame h15 mix",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4950,7 +4230,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/5e903307b7232a5e7a683c468357a763.png?v=1795841443&width=240",
    "key": "pl|Tineco|tineco floor one s9 scientist",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4961,7 +4241,7 @@
    "price": 2299,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/333a210957b504cf17c6c9d001dcc17e_09f6e348-5fd7-49b3-96c4-5da53c564a64.png?v=1785122410&width=240",
    "key": "pl|Tineco|tineco floor one i7 fold premium",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4973,7 +4253,7 @@
    "was": 3999,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/0e44a1e857d737112dc14a2239bda79c_9215dbbd-ff7a-4c7b-8303-495be25b3708.png?v=1767164733&width=240",
    "key": "pl|Tineco|tineco floor one s9 artist steam pro",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4985,7 +4265,7 @@
    "was": 3399,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/image20261218-095323.png?v=1797558832&width=240",
    "key": "pl|Tineco|tineco floor one s9 artist boost steam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -4997,7 +4277,7 @@
    "was": 3399,
    "img": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/01_e8262ebb-ba6c-4e9c-b4b6-6c592c189c03.jpg?v=1791430682&width=240",
    "key": "pl|Roborock|roborock f25 ultra steam gen 2",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -5012,7 +4292,7 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/333a210957b504cf17c6c9d001dcc17e_54a5098d-e453-4f53-9f39-000e66e7e20d.png?v=1781057351&width=240",
    "key": "pl|Tineco|tineco floor one s9 artist elite",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -5024,7 +4304,7 @@
    "was": 3999,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/333a210957b504cf17c6c9d001dcc17e_2f007aee-35fc-493c-bdd8-91f7af8032b9.png?v=1777268726&width=240",
    "key": "pl|Tineco|tineco floor one station s9 artist",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -5035,7 +4315,7 @@
    "price": 3299,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/d2cec32f2d307723f1abbddf30609ba1_f7da8f47-25e4-424b-b93e-e7d1ddb3ecea.png?v=1771059580&width=240",
    "key": "pl|Tineco|tineco floor one s7 stretch steam plus",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   },
   {
    "cat": "wet",
@@ -5046,7 +4326,7 @@
    "price": 3799,
    "img": "https://cdn.shopify.com/s/files/1/0711/6885/2013/files/S9-Artist-Boost-Steam.png?v=1796796059&width=240",
    "key": "pl|Tineco|tineco floor one s9 artist supersteam",
-   "seen": "2026-12-18T10:46:41.529Z"
+   "seen": "2026-12-19T10:18:27.513Z"
   }
  ]
 }
